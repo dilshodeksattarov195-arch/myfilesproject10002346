@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "emailstringify",
+        "uuid": 9864930,
+        "checksum": "1nl5pb"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
